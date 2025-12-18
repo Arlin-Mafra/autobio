@@ -1,0 +1,8 @@
+
+{
+  "name": "AutoBio - Vitrine Digital Automotiva",
+  "description": "Um micro-SaaS para vendedores de carros criarem uma vitrine digital otimizada para o link da bio do Instagram, com integração direta ao WhatsApp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
